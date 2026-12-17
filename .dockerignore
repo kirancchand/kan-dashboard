@@ -3,6 +3,5 @@ build
 .git
 .github
 .env
-.env.*
 npm-debug.log*
 .DS_Store

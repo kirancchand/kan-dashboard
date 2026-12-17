@@ -1,7 +1,8 @@
 // export const GET_MASTER_DATA =  'https://run.mocky.io/v3/3812981a-1351-4113-bd9c-55f00be29bfb';
-export const DEVURL = 'http://localhost:8080';
-export const GET_MASTER_DATA = 'http://localhost:8080/keyValue';
-export const MASTER_API = 'http://localhost:8080/master';
+import {ADMIN_URL} from '../../http/constants';
+export const DEVURL = ADMIN_URL;
+export const GET_MASTER_DATA = `${ADMIN_URL}/keyValue`;
+export const MASTER_API = `${ADMIN_URL}/master`;
 export const STATE_API = `${MASTER_API}/state`;
 export const DISTRICT_API = `${MASTER_API}/district`;
 export const MENU_API = `${MASTER_API}/menu`;
